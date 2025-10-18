@@ -29,11 +29,10 @@ Run the Workflow
 Save the workflow. Click Run.
 
 ## PROGRAM:
-<img width="1057" height="777" alt="image" src="https://github.com/user-attachments/assets/bb3f4417-4962-4f93-b431-0b6e3758c976" />
 
-<img width="1057" height="777" alt="image" src="https://github.com/user-attachments/assets/287506aa-893c-445c-9253-03bb1d515ab8" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2097a861-64ec-4e5e-8184-26901bb2a295" />
 
-
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/14ce107e-f9cd-4d8c-9776-807e3830c305" />
 
 ## OUTPUT:
 
